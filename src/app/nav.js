@@ -27,7 +27,7 @@ export function Navbar({name}) {
         <div className='flex flex-col'>
             <NavButton linkName={"About Me"} linkTo={"/"} name={name} id={"about"}/>
             <NavButton linkName={"Projects"} linkTo={"/projects"} name={name} id={"projects"} />
-            <NavButton linkName={"My Process"} linkTo={"/process"} name={name} id={"process"} />
+            <NavButton linkName={"Skills"} linkTo={"/skills"} name={name} id={"skills"} />
         </div>
         <div>
         <h2 className='text-base text-center opacity-70'>Email</h2>
