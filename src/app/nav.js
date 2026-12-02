@@ -7,9 +7,9 @@ import Link from 'next/link'
 export function Navbar({name}) {
     const [isHidden, setIsHidden] = useState(false)
     function toggleMenu() {
-        console.log(isHidden)
     setIsHidden(!isHidden)
   }
+  console.log(name)
 
   return (
     <>

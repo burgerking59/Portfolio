@@ -22,7 +22,7 @@ import {
 export default function Projects() {
   return (
     <div className="overflow-y-scroll h-screen">
-    <Navbar name={"process"} />
+    <Navbar name={"skills"} />
     <main className="bg-white text-text px-8 gap-1 sm:gap-5 items-center justify-center flex min-h-screen w-full md:w-[70vw] md:absolute md:top-0 md:right-0  flex-col items-center">
       
       <div className="flex h-full max-w-[90vw]">
